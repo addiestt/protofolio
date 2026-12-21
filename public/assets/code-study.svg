@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 720" fill="none">
+  <title>Code study — layers of a solution</title>
+  <desc>Original decorative vector concept art of suspended bracket panels and a faceted open cube. Abstract programming symbolism only, not a code editor screenshot or a claim of live repository data.</desc>
+  <!-- All geometry is original. No game or repository artwork is embedded. -->
+  <path d="m95 527 308-178 299 169-309 178Z" fill="#07142d" fill-opacity=".18"/>
+  <path d="m101 510 292-168 290 166-291 170Z" stroke="#67e1ff" stroke-width="2"/>
+  <path d="m146 512 247-142 244 140-245 143Z" stroke="#1554f5" stroke-width="2" stroke-dasharray="6 12"/>
+  <path d="M393 342V97m-292 413-36-21m618 19 33-19M392 678v25" stroke="#b2efff" stroke-width="2"/>
+  <path d="m279 366 140-80 142 80-141 83Z" fill="#b2efff" stroke="#07142d" stroke-width="3"/>
+  <path d="m279 366 141 83v161l-141-82Z" fill="#1554f5" stroke="#07142d" stroke-width="3"/>
+  <path d="m420 449 141-83v162l-141 82Z" fill="#07142d" stroke="#67e1ff" stroke-width="3"/>
+  <path d="m305 368 114-66 117 65-116 68Z" fill="#07142d"/>
+  <path d="m305 368 114-66v130Z" fill="#1554f5"/>
+  <path d="m419 302 117 65-117 65Z" fill="#67e1ff"/>
+  <path d="m420 449 1 137m-122-62 1-124" stroke="#67e1ff" stroke-width="3"/>
+  <path d="m447 473 32-19v37l-32 19Zm49-28 34-20v37l-34 19Z" fill="#1554f5"/>
+  <path d="m447 527 32-19v37l-32 19Zm49-28 34-20v37l-34 19Z" fill="#b2efff"/>
+  <path d="m330 446-17 10 18 30m34-20 18 30-17 10m-17-75 0 81" stroke="#f3feff" stroke-width="6" stroke-linecap="square"/>
+  <path d="m162 152 269-54 51 220-270 58Z" fill="#07142d"/>
+  <path d="m149 136 269-54 51 220-270 58Z" fill="#1554f5" stroke="#07142d" stroke-width="3"/>
+  <path d="m168 153 237-48 43 181-238 51Z" stroke="#67e1ff" stroke-width="2"/>
+  <path d="m246 183-38 50 56 31m102-106 55 31-38 50m-54-72-25 105" stroke="#b2efff" stroke-width="12" stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path d="m229 312 49-11m12-2 19-4" stroke="#f3feff" stroke-width="4"/>
+  <path d="m422 211 188 39 21 176-190-40Z" fill="#07142d"/>
+  <path d="m409 197 188 39 21 176-190-40Z" fill="#b2efff" stroke="#07142d" stroke-width="3"/>
+  <path d="m430 218 148 31 16 140-148-32Z" stroke="#1554f5" stroke-width="2"/>
+  <path d="m480 247-17 14 2 25-12 7 15 13 4 26 20 19m46-92 20 20 3 26 15 13-11 8 2 26-16 14" stroke="#1554f5" stroke-width="8" stroke-linejoin="bevel"/>
+  <path d="m514 283 5 47" stroke="#07142d" stroke-width="6"/>
+  <path d="m129 390 82-18 19 79-83 19Z" fill="#67e1ff" stroke="#07142d" stroke-width="3"/>
+  <path d="m151 419 12 10 20-29" stroke="#07142d" stroke-width="5" stroke-linecap="square"/>
+  <path d="m572 112 27 9-22 22ZM91 283l31-14-12 34Zm554 194 31-7-10 31Z" fill="#f3feff"/>
+  <path d="m345 56 4 24m-14-10 24-4M657 347l21 5m-8-13-5 21" stroke="#67e1ff" stroke-width="3"/>
+  <path d="m229 582 27 16m-32-2 15 9m342 12 29-17" stroke="#b2efff" stroke-width="3"/>
+</svg>

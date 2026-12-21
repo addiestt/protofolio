@@ -1,0 +1,117 @@
+/* Layout coordination: content-sized screens and a flow-based Home.
+   Preserve the established palette, slanted typography, artwork, and menu markers. */
+html { scroll-behavior: auto; scrollbar-gutter: stable; }
+body:has(.primary-nav.is-open) { overflow: hidden; }
+#main-content:focus, #screen-title:focus { outline: none; }
+.primary-nav .nav-extra { display: none; }
+.header-back { border: 1px solid #2a5270; background: transparent; color: #07142d; font-size: 10px; padding: 8px 10px; min-height: 44px; flex-shrink: 0; }
+.header-back:hover { background: #07142d; color: #b2efff; }
+.route-header .nav-cta > span { font-size: 17px; }
+
+/* The interactive layers participate in layout. Decorative art remains absolute.
+   A taller menu or translated caption can no longer end up behind the footer. */
+.hero.hero-start {
+  --hero-gutter: clamp(24px, 5vw, 76px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(280px, .88fr);
+  grid-template-rows: auto minmax(min-content, 1fr) auto;
+  gap: 24px 48px;
+  height: auto;
+  min-height: calc(100svh - 68px);
+  padding: 34px var(--hero-gutter) 0;
+}
+.hero-start .hero-title-block { position: relative; inset: auto; width: 100%; grid-column: 1; grid-row: 1; margin: 0 0 36px; }
+.hero-start h1 { font-size: clamp(80px, min(8.2vw, 11.8svh), 118px); }
+.hero-start .hero-file-label { margin-bottom: 12px; }
+.hero-start .hero-title-caption { font-size: 9px; line-height: 1.7; letter-spacing: 1.1px; padding: 4px 9px; margin-top: 12px; }
+.hero-start .chapter-menu { position: relative; inset: auto; grid-column: 1; grid-row: 2; width: min(100%, 490px); margin: 0; padding: 0 26px 18px 12px; }
+.hero-start .chapter-link { min-height: 44px; padding-block: 1px 3px; }
+.hero-start .chapter-label { font-size: clamp(34px, min(3.5vw, 5.6svh), 49px); }
+.hero-start .chapter-link-long .chapter-label { font-size: clamp(26px, min(2.8vw, 4.6svh), 40px); letter-spacing: -.7px; }
+.hero-start .chapter-link:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.hero-start .chapter-summary { margin-top: 16px; }
+.hero-start .hero-bio { position: relative; inset: auto; grid-column: 2; grid-row: 2; width: min(100%, 354px); justify-self: end; align-self: end; margin: 0 0 12px; padding: 24px; }
+.hero-start .hero-actions { flex-wrap: wrap; gap: 14px 20px; }
+.hero-start .hero-actions > a { min-height: 44px; }
+.hero-start .figure-note { position: relative; inset: auto; grid-column: 2; grid-row: 1; justify-self: end; align-self: end; width: fit-content; max-width: 100%; margin: 0 0 12px; }
+.hero-start .hero-footer { position: relative; inset: auto; grid-column: 1 / -1; grid-row: 3; width: calc(100% + var(--hero-gutter) * 2); margin-inline: calc(var(--hero-gutter) * -1); height: auto; min-height: 52px; padding: 10px var(--hero-gutter); flex-wrap: wrap; gap: 8px 24px; }
+.hero-start .hero-footer > span:first-child { white-space: nowrap; }
+.hero-start .hero-footer > a { min-height: 44px; }
+
+/* Screen menus remain available while the single document scroller moves. */
+@media (min-width: 761px) and (min-height: 650px) {
+  .screen-sidebar { position: sticky; top: 92px; align-self: start; }
+}
+a.fact-card { transition: transform 160ms var(--snap), box-shadow 160ms var(--snap), border-color 160ms; }
+a.fact-card:is(:hover, :focus-visible) { transform: translate(2px, -3px); border-color: var(--screen-accent); box-shadow: -4px 5px 0 var(--screen-shadow); }
+.view-panel > .panel-kicker { display: table; width: fit-content; max-width: 100%; padding: 4px 8px; border: 1px solid var(--screen-rule); background: var(--screen-panel-alt); font-size: 9px; letter-spacing: 1.2px; }
+
+.portfolio-app[data-screen="home"] .phase-exit .hero-title-block,
+.portfolio-app[data-screen="home"] .phase-exit .chapter-menu,
+.portfolio-app[data-screen="home"] .phase-exit .hero-bio { animation: home-panel-out 120ms ease-in both; }
+@keyframes home-panel-out { to { translate: -18px 0; clip-path: inset(0 0 0 14%); } }
+@media (max-width: 1200px) {
+  .hero.hero-start { column-gap: 32px; }
+  .hero-start .chapter-label { font-size: clamp(34px, min(4.3vw, 5.6svh), 49px); }
+  .hero-start .chapter-link-long .chapter-label { font-size: clamp(26px, min(3.4vw, 4.6svh), 40px); }
+  .hero-start .hero-bio { padding: 22px; }
+}
+@media (max-width: 950px) {
+  .hero.hero-start { --hero-gutter: 32px; column-gap: 26px; }
+  .hero-start .chapter-label { font-size: clamp(33px, min(4.7vw, 5.6svh), 45px); }
+  .hero-start .chapter-link-long .chapter-label { font-size: clamp(25px, min(3.5vw, 4.6svh), 36px); }
+  .hero-start .chapter-menu { padding-right: 18px; }
+  .hero-start .hero-bio { padding: 20px; }
+  .route-header .nav-inner { gap: 13px; }
+  .route-header .header-back { font-size: 9px; padding-inline: 8px; }
+}
+@media (max-width: 760px) {
+  .primary-nav .nav-extra { display: flex; }
+  .route-header .header-back { margin-left: auto; min-width: 44px; font-size: 0; }
+  .route-header .header-back::before { content: '←'; font-size: 18px; }
+  .route-header .nav-inner { gap: 14px; }
+  .hero.hero-start { --hero-gutter: 20px; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto auto; gap: 26px; height: auto; min-height: calc(100svh - 64px); padding-top: 48px; }
+  .hero-start .hero-title-block { grid-column: 1; grid-row: 1; margin-bottom: 12px; }
+  .hero-start h1 { font-size: clamp(78px, 14vw, 105px); }
+  .hero-start .hero-title-caption { font-size: 9px; }
+  .hero-start .chapter-menu { grid-column: 1; grid-row: 2; width: min(100%, 520px); padding: 0 22px 0 8px; }
+  .hero-start .chapter-link { min-height: 46px; }
+  .hero-start .chapter-label { font-size: clamp(34px, 7vw, 47px); }
+  .hero-start .chapter-link-long .chapter-label { font-size: clamp(27px, 5.4vw, 38px); }
+  .hero-start .hero-bio { grid-column: 1; grid-row: 3; width: 100%; justify-self: stretch; margin: 0; padding: 23px; }
+  .hero-start .hero-actions { gap: 14px 24px; }
+  .hero-start .figure-note { grid-column: 1; grid-row: 4; justify-self: end; margin: -8px 0 0; font-size: 6px; }
+  .hero-start .hero-footer { grid-column: 1; grid-row: 5; min-height: 56px; font-size: 7px; }
+}
+@media (max-width: 480px) {
+  .hero-start h1 { font-size: clamp(66px, 18vw, 85px); letter-spacing: -1.8px; }
+  .hero-start .chapter-label { font-size: clamp(32px, 9.4vw, 43px); }
+  .hero-start .chapter-link-long .chapter-label { font-size: clamp(25px, 7.1vw, 32px); }
+  .hero-start .hero-bio { padding: 22px; }
+  .hero-start .hero-actions { gap: 14px 20px; }
+  .hero-start .hero-actions .text-link { font-size: 11px; }
+  .route-header .brand { gap: 9px; }
+  .route-header .brand-name { font-size: 14px; }
+  .route-header .menu-toggle { min-width: 83px; gap: 11px; padding-inline: 10px; }
+}
+@media (max-width: 360px) {
+  .hero-start .chapter-label { font-size: 32px; }
+  .hero-start .chapter-link-long .chapter-label { font-size: 25px; }
+  .hero-start .hero-bio { padding-inline: 18px; }
+  .hero-start .hero-actions { gap: 12px 16px; }
+  .route-header .nav-inner { gap: 9px; }
+  .route-header .brand-mark { width: 29px; height: 33px; font-size: 23px; }
+  .route-header .header-back { padding-inline: 6px; }
+  .route-header .menu-toggle { min-width: 76px; gap: 9px; }
+}
+@media (min-width: 761px) and (max-height: 850px) {
+  .hero-start .chapter-summary, .hero-start .chapter-keyboard-help { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-app[data-screen="home"] .phase-exit .hero-title-block,
+  .portfolio-app[data-screen="home"] .phase-exit .chapter-menu,
+  .portfolio-app[data-screen="home"] .phase-exit .hero-bio { animation: none; }
+  a.fact-card { transition: none; }
+  a.fact-card:is(:hover, :focus-visible) { transform: none; }
+}
+

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 720" fill="none">
+  <title>Connection study — intersecting orbits</title>
+  <desc>Original decorative vector concept art: offset rings, angular bridges, and faceted connection nodes in midnight blue, cobalt, and cyan. Not a product screenshot, logo, or network metric.</desc>
+  <!-- Original geometric drawing. No external resources or embedded imagery. -->
+  <path d="M87 464 260 88l338 59 107 288-242 223Z" fill="#1554f5" fill-opacity=".12"/>
+  <path d="m88 570 379 94 192-187-339-105Z" fill="#07142d" fill-opacity=".18"/>
+  <g transform="rotate(-23 375 350)">
+    <ellipse cx="375" cy="350" rx="292" ry="229" stroke="#07142d" stroke-width="2"/>
+    <ellipse cx="375" cy="350" rx="263" ry="207" stroke="#67e1ff" stroke-width="18"/>
+    <ellipse cx="375" cy="350" rx="263" ry="207" stroke="#07142d" stroke-width="2"/>
+    <ellipse cx="375" cy="350" rx="230" ry="181" stroke="#b2efff" stroke-width="2" stroke-dasharray="3 15"/>
+    <path d="M112 350c0-114 118-207 263-207" stroke="#f3feff" stroke-width="7"/>
+    <path d="M638 350c0 114-118 207-263 207" stroke="#1554f5" stroke-width="22"/>
+  </g>
+  <g transform="rotate(36 375 350)">
+    <ellipse cx="375" cy="350" rx="175" ry="288" stroke="#b2efff" stroke-width="2"/>
+    <ellipse cx="375" cy="350" rx="150" ry="264" stroke="#1554f5" stroke-width="26"/>
+    <ellipse cx="375" cy="350" rx="150" ry="264" stroke="#07142d" stroke-width="2"/>
+    <path d="M225 350c0-146 67-264 150-264" stroke="#f3feff" stroke-width="8"/>
+    <path d="M525 350c0 146-67 264-150 264" stroke="#67e1ff" stroke-width="5"/>
+  </g>
+  <path d="m144 427 191-92 152 57 122-171" stroke="#07142d" stroke-width="14" stroke-linejoin="bevel"/>
+  <path d="m140 421 191-92 152 57 122-171" stroke="#f3feff" stroke-width="5" stroke-linejoin="bevel"/>
+  <path d="m333 330 40-117 112-17" stroke="#67e1ff" stroke-width="3"/>
+  <path d="m335 335 31 181 117 54" stroke="#b2efff" stroke-width="3"/>
+  <path d="m333 299 36 31-11 42-43 11-26-36Z" fill="#07142d"/>
+  <path d="m330 292 36 31-11 42-43 11-26-36Z" fill="#f3feff" stroke="#07142d" stroke-width="3"/>
+  <path d="m330 292 36 31-36 14-44 3Z" fill="#b2efff"/>
+  <path d="m330 337 25 28-43 11-26-36Z" fill="#67e1ff"/>
+  <path d="m330 337 36-14-11 42Z" fill="#1554f5"/>
+  <g stroke="#07142d" stroke-width="3">
+    <path d="m127 401 31 7 10 31-31 15-24-23Z" fill="#67e1ff"/>
+    <path d="m477 363 30 9 8 29-29 16-24-24Z" fill="#b2efff"/>
+    <path d="m600 193 26 17-3 29-30 7-17-26Z" fill="#f3feff"/>
+    <path d="m365 194 20 5 6 20-19 12-18-16Z" fill="#1554f5"/>
+    <path d="m473 552 22 5 7 21-22 12-17-17Z" fill="#67e1ff"/>
+  </g>
+  <path d="m635 432 38-13-16 38ZM143 157l29 7-21 22ZM290 607l22-5-6 23Z" fill="#f3feff"/>
+  <path d="M85 312h31m-16-15v30m530 254h24m-12-12v24" stroke="#07142d" stroke-width="2"/>
+  <path d="m78 475 52 19m491-353 22-37M520 650l-10-28" stroke="#67e1ff" stroke-width="3"/>
+</svg>

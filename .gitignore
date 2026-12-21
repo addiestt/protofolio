@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+# Editorial review notes are internal, not public portfolio content.
+content-review.md
+# Personal project brief and generated/local working files.
+prompt.md
+coverage/
+.cache/
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp

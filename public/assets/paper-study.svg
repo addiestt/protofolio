@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" fill="none">
+  <title>Paper study — a work in progress</title>
+  <desc>Original decorative concept art of three angled cut-paper sheets, a folded corner, and abstract editorial marks. These are symbolic shapes, not a resume screenshot, credential, or real document.</desc>
+  <!-- Original vector paths, drawn for this portfolio. -->
+  <ellipse cx="363" cy="639" rx="259" ry="48" transform="rotate(-12 363 639)" fill="#07142d" fill-opacity=".17"/>
+  <path d="m109 247 352-133 184 456-350 135Z" fill="#07142d"/>
+  <path d="m94 230 352-133 184 456-350 135Z" fill="#1554f5" stroke="#07142d" stroke-width="3"/>
+  <path d="m120 241 314-118 164 411-312 121Z" stroke="#b2efff" stroke-width="2"/>
+  <path d="m160 244 156-58m-143 88 104-39m-41 144 223-83m-210 118 156-59m-144 93 207-78m-194 112 141-53" stroke="#67e1ff" stroke-width="6"/>
+  <path d="m254 97 343 39-61 483-342-42Z" fill="#07142d"/>
+  <path d="m243 82 343 39-61 483-342-42Z" fill="#67e1ff" stroke="#07142d" stroke-width="3"/>
+  <path d="m270 112 281 32-53 425-279-35Z" stroke="#1554f5" stroke-width="2"/>
+  <path d="m293 156 157 18m-162 14 105 12m-116 65 228 27m-232 7 167 20m-171 12 221 26m-225 7 140 17" stroke="#1554f5" stroke-width="7"/>
+  <path d="m167 151 289-51 105 73 78 437-383 68Z" fill="#07142d"/>
+  <path d="m151 132 289-51 105 73 78 437-383 68Z" fill="#f3feff" stroke="#07142d" stroke-width="3"/>
+  <path d="m440 81 15 96 90-23Z" fill="#b2efff" stroke="#07142d" stroke-width="3" stroke-linejoin="bevel"/>
+  <path d="m455 177 90-23-77 46Z" fill="#07142d" fill-opacity=".12"/>
+  <path d="m184 170 137-24 13 72-137 25Z" fill="#1554f5"/>
+  <path d="m206 183 90-16m-85 43 58-10" stroke="#f3feff" stroke-width="6"/>
+  <path d="m209 288 273-48" stroke="#07142d" stroke-width="3"/>
+  <path d="m215 320 62-11m-56 42 224-39m-218 72 185-33m-179 65 237-42" stroke="#1554f5" stroke-width="6"/>
+  <path d="m239 454 62-11m-56 43 224-40m-218 72 185-33" stroke="#1554f5" stroke-width="6"/>
+  <path d="m259 564 73-13 6 34-73 13Z" fill="#b2efff" stroke="#1554f5" stroke-width="2"/>
+  <path d="m347 548 73-13 6 34-73 13Z" fill="#b2efff" stroke="#1554f5" stroke-width="2"/>
+  <path d="m435 532 73-13 6 34-73 13Z" fill="#b2efff" stroke="#1554f5" stroke-width="2"/>
+  <path d="m511 401 12 74m-6-109 3 15" stroke="#67e1ff" stroke-width="5"/>
+  <path d="m94 126 26-37 11 41Zm500 154 37-16-13 40ZM79 510l25 5-16 22Z" fill="#b2efff"/>
+  <path d="m562 90 24-8m-16-8 8 24M102 573l-18 22m-2-20 22 18" stroke="#07142d" stroke-width="2"/>
+  <path d="m368 687 101-18m-80 29 101-18" stroke="#67e1ff" stroke-width="3"/>
+</svg>
